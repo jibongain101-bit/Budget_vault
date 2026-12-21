@@ -12,7 +12,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import re, os
-          t = open('BudgetVault-all-files.md', encoding='utf-8').read()
+          t = open('BudgetVault-all-files (1).md', encoding='utf-8').read()
           parts = re.split(r'^=== FILE: (.+?) ===\r?\n', t, flags=re.M)
           assert len(parts) > 1, 'No files found in BudgetVault-all-files.md'
           for i in range(1, len(parts), 2):
